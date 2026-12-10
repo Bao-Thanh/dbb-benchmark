@@ -46,9 +46,8 @@ Results are written under `Results/explainable/`; exported Gradio files under `R
 - `Code/reporting/` — charts and report archives
 - `Code/scripts/` — CLI and dataset setup
 - `Code/notebooks/` — four contributed notebooks
-- `Code/legacy/archive_versions/` — archived historical scripts
 
-The old Streamlit UI source files were removed from the active `Code/apps/` directory. Existing worker/reporting and test logic is preserved.
+The obsolete Streamlit UI and archived script versions have been removed; historical versions remain available in Git history. Existing worker/reporting and test logic is preserved.
 
 ## Tests
 
