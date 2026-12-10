@@ -29,14 +29,11 @@ Write-Host "Thu muc model: $modelDir" -ForegroundColor Cyan
 Write-Host 'LUU Y: Neu Ollama da chay truoc khi thiet lap OLLAMA_MODELS, hay thoat Ollama hoan toan va khoi dong lai de server su dung dung thu muc.' -ForegroundColor Yellow
 
 $models = @(
-    'qwen3:0.6b',
-    'qwen3:1.7b',
-    'llama3.2:1b',
-    'gemma3:1b',
-    'phi3:mini',
-    'smollm2:1.7b',
-    'stablelm2:1.6b',
-    'tinyllama:1.1b'
+    'llama3.2-vision:11b',
+    'llama3.2:3b',
+    'llama3.1:8b',
+    'mistral:7b-instruct-v0.3-q4_K_M',
+    'qwen2.5:7b-instruct'
 )
 
 # The Ollama server must be running before pull commands.
