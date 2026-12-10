@@ -24,7 +24,9 @@ if hasattr(sys.stdout, 'reconfigure'):
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / 'Dataset' / 'Bias-Dataset.csv'
 OUT = ROOT / 'Results' / 'local_compare'
-MODELS = ['qwen3:0.6b', 'llama3.2:1b', 'gemma3:1b', 'qwen3:1.7b']
+from Code.core.dbb_inference import MODELS as BENCHMARK_MODELS
+
+MODELS = list(BENCHMARK_MODELS)
 COLUMNS = ['run_id','model','row_id','bias_type','target','label','answer','selected_original','raw','input_tokens','output_tokens','seconds','error']
 URL = 'http://127.0.0.1:11434/api/chat'
 

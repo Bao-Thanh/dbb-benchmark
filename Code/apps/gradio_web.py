@@ -46,7 +46,7 @@ def export(rid,name,data):
 
 def model_options():
     models=models_available()
-    info='✓ Ollama · '+str(len(models))+' model khả dụng' if models else '⚠ Ollama chưa kết nối; chạy ollama serve và tải model trước.'
+    info='✓ Ollama · '+str(len(models))+' model khả dụng' if models else '⚠ Không có model benchmark khả dụng; kiểm tra Ollama và chạy Code/download_models.ps1.'
     return (gr.update(choices=models,value=models[:1]),gr.update(choices=models,value=models[:1]),gr.update(choices=models,value=models[:1]),gr.update(choices=models,value=models[0] if models else None),gr.update(choices=models,value=models[0] if models else None),info)
 
 def dataset_info():

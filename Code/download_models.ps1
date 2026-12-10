@@ -1,4 +1,4 @@
-# DBB Benchmark - download the 8 Ollama models used in the experiments.
+# DBB Benchmark - download the 5 selected Ollama models.
 # Run from any folder: powershell -ExecutionPolicy Bypass -File .\Code\download_models.ps1
 param(
     [switch]$OnlyMissing
