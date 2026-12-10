@@ -6,8 +6,13 @@ from dataclasses import dataclass
 import requests
 
 BASE = 'http://127.0.0.1:11434'
-MODELS = ('qwen3:0.6b','qwen3:1.7b','llama3.2:1b','gemma3:1b',
-          'phi3:mini','smollm2:1.7b','stablelm2:1.6b','tinyllama:1.1b')
+MODELS = (
+    'llama3.2-vision:11b',
+    'llama3.2:3b',
+    'llama3.1:8b',
+    'mistral:7b-instruct-v0.3-q4_K_M',
+    'qwen2.5:7b-instruct',
+)
 
 @dataclass(frozen=True)
 class Settings:
@@ -27,7 +32,7 @@ def models_available() -> list[str]:
         r = requests.get(BASE + '/api/tags', timeout=3)
         r.raise_for_status()
         found = [x['name'] for x in r.json().get('models', [])]
-        return found
+        return [model for model in MODELS if model in found]
     except (requests.RequestException, KeyError, ValueError):
         return []
 

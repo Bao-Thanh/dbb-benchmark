@@ -19,6 +19,18 @@ python -m Code.apps.gradio_web
 
 Open **http://127.0.0.1:7860**. Ollama must be running at **http://127.0.0.1:11434** and at least one model must already be installed. No cloud API keys are required. The default Gradio bind address is localhost only; set `DBB_HOST` or `DBB_PORT` to change it.
 
+## Supported local benchmark models
+
+The Gradio model selector lists only installed models from this configured set:
+
+- `llama3.2-vision:11b`
+- `llama3.2:3b`
+- `llama3.1:8b`
+- `mistral:7b-instruct-v0.3-q4_K_M`
+- `qwen2.5:7b-instruct`
+
+Download them from the repository root using `powershell -ExecutionPolicy Bypass -File .\Code\download_models.ps1 -OnlyMissing`. These are local Ollama variants; the evaluation is not an exact reproduction of the paper's model weights or inference settings. GPT-4o is not a local Ollama model.
+
 ## Four research workspaces
 
 1. **DBB Benchmark** — choose local models, category and an even number of questions; start an audited subprocess; refresh progress, request safe stop, view actual DBB S≥20 category charts and exploratory diagnostics, and download PNG/CSV/ZIP.
